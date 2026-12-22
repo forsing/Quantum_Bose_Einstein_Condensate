@@ -66,9 +66,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -3279,17 +3279,17 @@ Qiskit Bose Hubbard | Bosonic Interference
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.55325669
 TEST       | NLL 16.55621468
-NEXT       | 01 06 07 11 13 23 32
+NEXT       | 01 x 07 y 13 z 32
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.55772418
 TEST       | NLL 16.55477411
-NEXT       | 06 07 19 23 30 37 38
+NEXT       | 06 x 19 y 30 z 38
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.56082633
 TEST       | NLL 16.54758744
-NEXT       | 01 04 11 18 20 25 28
+NEXT       | 01 x 11 y 20 z 28
 
 ==================================================================
 """
